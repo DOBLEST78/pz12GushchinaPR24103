@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.App" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowBackground">#FAF8FF</item>
+    </style>
+</resources>
